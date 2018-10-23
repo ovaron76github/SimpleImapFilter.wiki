@@ -9,7 +9,9 @@ Description for config file (which is the first parameter of jar file):
 
 `#RULENO = Consecutive number for sequence of server rules (some kind of integer id)`
 
+
 `#activeServers = SERVERNAME  (more than one servers should be comma separated)`
+
 
 `#SERVERNAME.active = true / false`
 
@@ -20,6 +22,7 @@ Description for config file (which is the first parameter of jar file):
 `#SERVERNAME.username = IMAP USERNAME`
 
 `#SERVERNAME.password = IMAP PASSWORD`
+
 
 `#SERVERNAME.rule.RULENO.active = true / false`
 
