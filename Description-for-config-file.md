@@ -1,4 +1,4 @@
-<i>Description for config file (which is the first parameter of jar file):</i><br>
+<h3>Description for config file (which is the first parameter of jar file):</h3><br>
 <br>
 #Description of available options<br>
 #SERVERNAME = defined name for server which also needed to be activated unter activeServers<br>
