@@ -1,6 +1,8 @@
 Welcome to the SimpleImapFilter wiki!<br>
 <br>
-Description for config file (which is the first parameter of jar file):<br>
+<br>
+<i>Description for config file (which is the first parameter of jar file):</i><br>
+<br>
 #Description of available options<br>
 #SERVERNAME = defined name for server which also needed to be activated unter activeServers<br>
 #RULENO = Consecutive number for sequence of server rules (some kind of integer id)<br>
