@@ -1,6 +1,3 @@
-Welcome to the SimpleImapFilter wiki!<br>
-<br>
-<br>
 <i>Description for config file (which is the first parameter of jar file):</i><br>
 <br>
 #Description of available options<br>
